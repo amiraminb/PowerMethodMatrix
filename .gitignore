@@ -1,0 +1,12 @@
+# Build output
+bin/
+*.class
+
+# IDE artifacts
+.vscode/
+.idea/
+*.iml
+
+# OS noise
+.DS_Store
+Thumbs.db
